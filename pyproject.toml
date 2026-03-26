@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agora-develop-an-advanced-multi-modal-agent-co"
+version = "0.1.0"
+description = "Develop an Advanced Multi-Modal Agent Coordination Platform"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "Flask",
+    "requests",
+]
+
+[tool.setuptools]
+py-modules = ["main"]
